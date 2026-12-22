@@ -2,7 +2,12 @@ NOTICE
 
 This repository is not entirely original work.
 
-train.csv and dataset.csv are copies of the Kaggle Spaceship Titanic dataset (columns PassengerId, HomePlanet, CryoSleep, Cabin, Destination, Age, VIP, RoomService, FoodCourt, ShoppingMall, Spa, VRDeck, Name, Transported). The MIT license applies to the application code only, not to that data. The sidebar logo is loaded from an external site and is not covered.
+train.csv is a copy of the Kaggle Spaceship Titanic dataset (columns
+PassengerId, HomePlanet, CryoSleep, Cabin, Destination, Age, VIP, RoomService,
+FoodCourt, ShoppingMall, Spa, VRDeck, Name, Transported). dataset.csv is the
+first 92 rows of train.csv, which app.py rewrites when a CSV is uploaded. The
+MIT license applies to the application code only, not to that data. The sidebar
+logo is loaded from an external site and is not covered.
 
 Nothing in this repository grants a license to third-party material it
 contains or depends on. Where a third party's terms apply, those terms govern
